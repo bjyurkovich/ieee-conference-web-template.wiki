@@ -14,7 +14,7 @@ with:
     <div class="" style="margin-top:3%;width:100%;height:100px;background:url(images/css.png) no-repeat"> </div>
     <div style="margin-top:1%;width:180px;height:100px;">Sponsored by IEEE Control Systems Society</div>
     <div style="margin-top:1%;width:180px;height:50px;background:url(images/sice-logo.png) no-repeat"></div>
-    <div style="margin-top:1%;width:180px;height:100px;">Sponsored by SICE</div>
+    <div style="margin-top:1%;width:180px;height:100px;">Technically Co-sponsored by SICE</div>
 </div>
 ```
 
@@ -25,12 +25,12 @@ where you add the lines:
     ...
     <div style="margin-top:1%;width:180px;height:100px;">Sponsored by IEEE Control Systems Society</div>
     ...
-    <div style="margin-top:1%;width:180px;height:100px;">Sponsored by SICE</div>
+    <div style="margin-top:1%;width:180px;height:100px;">Technically Co-sponsored by SICE</div>
 </div>
 ```
 in their respective spots.  
 
-Note that you will also need to change the `div` height to `50px` on this line:
+Note that you will also need to change the `div` height from `100px` to `50px` on this line:
 ```html
 <div style="margin-top:1%;width:180px;height:50px;background:url(images/sice-logo.png) no-repeat"></div>
 ```
