@@ -1,6 +1,6 @@
 If you would like to edit the sidebar header, you can replace the lines in the right-most container.
 
-For example, if you wanted to add sponsor tag lines under the sponsor images [here]() in [`header-left-bar.php`](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php), you would replace this code (found around [here](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php#L111)): 
+For example, if you wanted to add sponsor tag lines under the sponsor images [here](http://ccta2018.ieeecss.org/) in [`header-left-bar.php`](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php), you would replace this code (found around [here](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php#L111)): 
 
 ```html
 <div class="flex flex-wrap logos" style="width: 15%">
