@@ -1,3 +1,5 @@
+# Editing Header Logo Example
+
 If you would like to edit the sidebar header, you can replace the lines in the right-most container.
 
 For example, if you wanted to add sponsor tag lines under the sponsor images [here](http://ccta2018.ieeecss.org/) in [`header-left-bar.php`](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php), you would replace this code (found around [here](https://github.com/bjyurkovich/ieee-conference-web-template/blob/master/header-left-bar.php#L111)): 
@@ -18,8 +20,8 @@ with:
 </div>
 ```
 
-where you add the lines:
-
+## Another Way to Look at it:
+Another way to look at it is you need to add these lines:
 ```html
 <div class="flex flex-wrap logos" style="width: 15%">
     ...
@@ -30,7 +32,7 @@ where you add the lines:
 ```
 in their respective spots.  
 
-Note that you will also need to change the `div` height from `100px` to `50px` on this line:
+You will also need to change the `div` height from `100px` to `50px` on the `sice-logo.png` line:
 ```html
 <div style="margin-top:1%;width:180px;height:50px;background:url(images/sice-logo.png) no-repeat"></div>
 ```
