@@ -30,7 +30,7 @@ where you add the lines:
 ```
 in their respective spots.  
 
-> Note that you will also need to change the `div` height to `50px` on this line:
-> ```html
+Note that you will also need to change the `div` height to `50px` on this line:
+```html
 <div style="margin-top:1%;width:180px;height:50px;background:url(images/sice-logo.png) no-repeat"></div>
 ```
